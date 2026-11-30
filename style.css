@@ -15,3 +15,11 @@ h1 { font-size:32px; margin:24px 0 8px; } h2 { font-size:22px; margin:28px 0 6px
 .muted { color:var(--muted); font-size:14px; }
 footer { max-width:960px; margin:0 auto; padding:24px 16px 40px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
 @media (max-width:600px) { header nav { gap:10px; font-size:14px; } h1 { font-size:26px; } }
+
+/* printables */
+.packs { display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:18px; margin:20px 0; }
+.pack { background:var(--card); border:2px solid var(--line); border-radius:18px; padding:14px; text-align:center; }
+.pack img { width:100%; border-radius:10px; background:#fff; }
+.pack h2 { margin:10px 0 0; font-size:20px; }
+.pack .btn { font-size:15px; padding:10px 16px; }
+.pack .buy { display:block; margin-top:8px; font-weight:700; }
